@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-05T04:27:58.604680+00:00",
+  "last_run_utc": "2026-12-05T13:38:12.309843+00:00",
   "last_errors": [
     "l-1-blanket-regular: 403 Client Error: Forbidden for url: https://checkvisaslots.com/latest-us-visa-availability/l-1-blanket-regular/",
     "l-1-individual-regular: 403 Client Error: Forbidden for url: https://checkvisaslots.com/latest-us-visa-availability/l-1-individual-regular/",
@@ -17,6 +17,6 @@
     "h-4-regular: 403 Client Error: Forbidden for url: https://checkvisaslots.com/latest-us-visa-availability/h-4-regular/"
   ],
   "started": true,
-  "last_block_alert": "2026-12-04",
-  "last_digest": "2026-11-28"
+  "last_block_alert": "2026-12-05",
+  "last_digest": "2026-12-05"
 }
